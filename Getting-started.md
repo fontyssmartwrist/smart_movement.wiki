@@ -36,7 +36,7 @@ Now you can use the following topics to move to the robot in RViz. Be aware that
 
 `'/goal_smart_wrist'` for sending the whole Pose.
 
-`'/web_goal'` for sending 5 angle values.
+`'/web_goal'` for sending 5 joint angle values.
 
 `'/web_leveled_goal'`for going to a position while being perpendicular to the ground.
 
