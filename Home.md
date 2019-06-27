@@ -12,4 +12,6 @@ or
 
 [https://moveit.ros.org/](https://moveit.ros.org/)
 
+***
+
 [next](https://github.com/fontyssmartwrist/smart_movement/wiki/Creating-to-MoveIt!-package)
