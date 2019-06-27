@@ -14,4 +14,4 @@ or
 
 ***
 
-[next](https://github.com/fontyssmartwrist/smart_movement/wiki/Creating-to-MoveIt!-package)
+[Next: Creating to MoveIt! package](https://github.com/fontyssmartwrist/smart_movement/wiki/Creating-to-MoveIt!-package)
