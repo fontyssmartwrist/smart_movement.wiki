@@ -30,7 +30,7 @@ Start with running the MoveIt! package launch file with the following command in
 
 To start the commander node:
 
-'rosrun smart_movement web_moveit_coordinate_node.py'
+`rosrun smart_movement web_moveit_coordinate_node.py`
 
 Now you can use the following topics to move to the robot in RViz. Be aware that these goals need to reachable by the Fontys Smart Wrist, otherwise no path will be found.
 
