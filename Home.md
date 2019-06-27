@@ -11,3 +11,5 @@ In this wiki you can read about our findings and results on working with the Mov
 or
 
 [https://moveit.ros.org/](https://moveit.ros.org/)
+
+[next](https://github.com/fontyssmartwrist/smart_movement/wiki/Creating-to-MoveIt!-package)
