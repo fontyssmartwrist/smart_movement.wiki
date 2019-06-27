@@ -39,3 +39,6 @@ Now you can use the following topics to move to the robot in RViz. Be aware that
 `'/web_goal'` for sending 5 angle values.
 
 `'/web_leveled_goal'`for going to a position while being perpendicular to the ground.
+
+***
+[Previous: TRAC-IK plugin](https://github.com/fontyssmartwrist/smart_movement/wiki/TRAC-IK-plugin)
