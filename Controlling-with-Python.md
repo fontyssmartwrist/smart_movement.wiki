@@ -156,3 +156,8 @@ All of the earlier mentioned functions were combined in a single script. This sc
 ## Result
 
 The full script can be found in the source of this package. The file is called [web_moveit_coordinate_node.py](https://github.com/fontyssmartwrist/smart_movement/blob/master/src/web_moveit_coordinate_node.py)
+
+***
+[Next: TRAC-IK plugin](https://github.com/fontyssmartwrist/smart_movement/wiki/TRAC-IK-plugin)
+
+[Previous: Creating to MoveIt! package](https://github.com/fontyssmartwrist/smart_movement/wiki/Creating-to-MoveIt!-package)
