@@ -3,3 +3,8 @@ To improve the speed of the inverse kinematic calculations without losing precis
 `sudo apt-get install ros-kinetic-trac-ik-kinematics-plugin`
 
 More information on TRAC-IK can be found at: [http://wiki.ros.org/trac_ik](http://wiki.ros.org/trac_ik).
+
+***
+[Next: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started)
+
+[Previous: Controlling with Python](https://github.com/fontyssmartwrist/smart_movement/wiki/Controlling-with-Python)
