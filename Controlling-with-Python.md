@@ -1,4 +1,4 @@
-When controlling the robot with python the moveit_commander package is used. This is included in  MoveIt! and full documentation can be found at:
+When controlling the robot with python the move_group_interface is used. This is included in  MoveIt! and full documentation can be found at:
 
 [http://docs.ros.org/kinetic/api/moveit_commander/html/annotated.html ](http://docs.ros.org/kinetic/api/moveit_commander/html/annotated.html )
 
