@@ -29,7 +29,7 @@ To do visualization and command of the simulated robot, RViz with special MoveIt
 `roslaunch moveit_smart_wrist demo.launch`
 
 ***
-[next](https://github.com/fontyssmartwrist/smart_movement/wiki/Controlling-with-Python)
+[Next: Controlling with Python](https://github.com/fontyssmartwrist/smart_movement/wiki/Controlling-with-Python)
 
-[previous](https://github.com/fontyssmartwrist/smart_movement/wiki)
+[Previous: Introduction](https://github.com/fontyssmartwrist/smart_movement/wiki)
 
