@@ -1,0 +1,1 @@
+![software architecture](https://github.com/fontyssmartwrist/smart_movement/blob/master/software_architecture.png)
