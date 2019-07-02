@@ -19,6 +19,7 @@ A **protocol** was developed for the communication between the clients and the s
 ![c](https://github.com/fontyssmartwrist/smart_movement/blob/master/ROS_Codesys_client.png)
 
 As shown in figure3, the CodeSys has three TCP clients:
+
 **1) Read client:​ To receive waypoints from Moveit, receive status commands (Change**
 **speed, Brake, Start, Stop) from the web client**.
 
@@ -30,6 +31,7 @@ As shown in figure3, the CodeSys has three TCP clients:
 For the ROS server to distinguish between the clients, a communication protocol was developed, where each client sends after establishing a TCP communication **Read** or **Write** or **Info** to the ROS server as shown in the flowchart.
 Done signal is sent from Codesys client to the ROS server, to ensure that SmartWrist has reached the final waypoint. After receiving the Done signal, the ROS server goes to the listening state for new waypoints coming from Moveit. The encoder data is published to the /goal_reached topic to be visualized in the HTML web client.
 
+To read more about this topic please refer to [Web_ROS_CodeSys_Report](https://github.com/fontyssmartwrist/smart_movement/blob/master/Web_ROS_CodeSys_Report.pdf)
 
 
 
