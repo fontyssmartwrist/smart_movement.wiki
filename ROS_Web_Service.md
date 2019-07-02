@@ -8,3 +8,12 @@ To start the service node run the command below in a terminal
 
 `rosrun smart_movement handle_web_server.py`
 
+***
+
+[Previous: MultiThreading server](https://github.com/fontyssmartwrist/smart_movement/wiki/MultiThreading-server).
+
+[Next:Combine-Encoder-data-from-Codesys-and-Dyanamixel](https://github.com/fontyssmartwrist/smart_movement/wiki/Combine-Encoder-data-from-Codesys-and-Dyanamixel)
+
+
+
+***
