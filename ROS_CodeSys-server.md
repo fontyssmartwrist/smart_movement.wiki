@@ -10,5 +10,9 @@ https://github.com/fontyssmartwrist/smart_movement/blob/master/ROS%20and%20CodeS
 Multiple CodeSys clients needs to be served from ROS side at the same time. To
 create an illusion of multithreading program threads have being implemented.
 
+***
+[Next: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started)
+
+[Previous: Controlling with Python](https://github.com/fontyssmartwrist/smart_movement/wiki/Controlling-with-Python)
 
 
