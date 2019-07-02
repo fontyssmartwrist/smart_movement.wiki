@@ -12,6 +12,13 @@ To start the multithreading server type the command below in a terminal
 rosrun smart_movement server_threading_pool_meee.py 
 
 
+Multiple CodeSys clients needs to be served from ROS side at the same time.To create an illusion of multithreading program threads have being implemented. To work with threads in python, the **threading** module has being used. It provides simple and well documented API to create multiple threads in the program. Creating a thread
+requires resources from the process, multiple threads in one process means less resources to each thread which can affect the performance of the server. To avoid this problem, the threading pool was limited to four worker threads at a time.
+
+A `**protocol**` was developed for the communication between the clients and the server.
+
+
+
 
 
 
