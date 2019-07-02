@@ -9,7 +9,7 @@ document (ROS and CodeSys communication). To read the document https://github.co
 Multiple CodeSys clients needs to be served from ROS side at the same time. To create an illusion of multithreading program threads have being implemented.
 To start the multithreading server type the command below in a terminal 
 
-  rosrun smart_movement server_threading_pool_meee.py
+  rosrun smart_mouvement server_threading_pool_meee.py
 
 ewer  w
 
