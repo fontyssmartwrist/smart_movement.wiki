@@ -42,7 +42,7 @@ To read more about this topic please refer to [Web_ROS_CodeSys_Report](https://g
 
 [Previous: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started).
 
-[Next:](https://github.com/fontyssmartwrist/smart_movement/wiki/ROS_Web_Service)
+[Next:ROS_Web_Service](https://github.com/fontyssmartwrist/smart_movement/wiki/ROS_Web_Service)
 
 
 
