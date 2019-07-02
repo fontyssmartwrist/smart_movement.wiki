@@ -4,11 +4,17 @@ in the SmartWrist. The first chapter reviews the Multithreading server and Codes
 ## 2.MultiThreading ROS server- CodeSys client 
 The communication between ROS and Codesys is implemented through the TCP
 sockets. The implementation of the TCP sockets is chosen based on the research
-document (ROS and CodeSys communication).
-https://github.com/fontyssmartwrist/smart_movement/blob/master/ROS%20and%20CodeSys%20communication%20report.pdf
+document (ROS and CodeSys communication). To read the document https://github.com/fontyssmartwrist/smart_movement/blob/master/ROS%20and%20CodeSys%20communication%20report.pdf
 ## 2.1 MutiThreading ROS server
-Multiple CodeSys clients needs to be served from ROS side at the same time. To
-create an illusion of multithreading program threads have being implemented.
+Multiple CodeSys clients needs to be served from ROS side at the same time. To create an illusion of multithreading program threads have being implemented.
+To start the multithreading server type the command below in a terminal 
+
+rosrun smart_movement server_threading_pool_meee.py
+
+
+
+
+
 
 ***
 [Next: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started)
