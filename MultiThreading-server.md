@@ -39,9 +39,9 @@ To read more about this topic please refer to [Web_ROS_CodeSys_Report](https://g
 
 
 ***
-[Next: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started)
 
-[Previous: Controlling with Python](https://github.com/fontyssmartwrist/smart_movement/wiki/Controlling-with-Python)
+[Previous: Getting started](https://github.com/fontyssmartwrist/smart_movement/wiki/Getting-started)
+[Next:](https://github.com/fontyssmartwrist/smart_movement/wiki/ROS_Web_Service)
 
 
 
