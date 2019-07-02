@@ -16,6 +16,13 @@ To start the multithreading server type the command below in a terminal
 
    2) Install MoveIt! TRAC-IK plugin with the following command
 
+ 1) Install MoveIt! kinetic with the following command
+
+	sudo apt install ros-kinetic-moveit
+
+   2) Install MoveIt! TRAC-IK plugin with the following command
+
+
 
 
 
