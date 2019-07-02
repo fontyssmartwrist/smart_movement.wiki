@@ -10,8 +10,11 @@ Multiple CodeSys clients needs to be served from ROS side at the same time. To c
 To start the multithreading server type the command below in a terminal 
 
   rosrun smart_mouvement server_threading_pool_meee.py
+1) Install MoveIt! kinetic with the following command
 
-ewer  w
+	sudo apt install ros-kinetic-moveit
+
+   2) Install MoveIt! TRAC-IK plugin with the following command
 
 
 
